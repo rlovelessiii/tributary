@@ -9,11 +9,24 @@ Tributary is a Windows app that changes your desktop wallpaper and lock screen. 
 It's made by LEIIID and available from the Microsoft Store.
 
 - [Privacy policy](privacy.html)
+- [Copyright complaints](#copyright-complaints)
 - [For website owners](#for-website-owners)
 
 ## Help and contact
 
 Something not working, or an idea for the app? **[Report a problem or suggest something](https://github.com/rlovelessiii/tributary/issues/new)**. You'll need a free GitHub account to post.
+
+## Copyright complaints
+
+Tributary doesn't host or send out any pictures. Each PC downloads pictures straight from the site they're on (GitHub, NASA, ESO, ESA/Webb or Wikimedia Commons), the way a web browser would. The picture sources Tributary suggests are ones whose licences allow it, and it shows each picture's credit and licence where the site gives them. Collections on GitHub are found by a search the user types, and are made and published by other people.
+
+If a collection or source that Tributary finds or suggests uses your work without permission, **[tell us here](https://github.com/rlovelessiii/tributary/issues/new?title=Copyright%20complaint)** (a free GitHub account is needed to post). Please include:
+
+- The collection or source: its link, or its name as Tributary shows it.
+- Which pictures are yours, and where your original work can be seen.
+- How to reach you.
+
+Tributary will take it out of its search results, featured collections and suggestions in its next update, and say so on your issue. To have the pictures themselves taken down, also contact the site they're on, because that's where they're kept. For GitHub, that's [GitHub's DMCA takedown policy](https://docs.github.com/en/site-policy/content-removal-policies/dmca-takedown-policy).
 
 ## For website owners
 

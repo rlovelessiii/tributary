@@ -58,4 +58,4 @@ If this policy changes, this page will be updated and the date at the top will c
 
 ## Contact
 
-Questions about this policy? [Open an issue](https://github.com/rlovelessiii/tributary/issues/new) (a free GitHub account is needed to post).
+Questions about this policy? [Open an issue](https://github.com/rlovelessiii/tributary/issues/new) (a free GitHub account is needed to post). For copyright complaints, see [Copyright complaints](./#copyright-complaints) on the support page.
