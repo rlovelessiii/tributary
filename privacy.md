@@ -4,7 +4,7 @@ title: Tributary privacy policy
 
 # Tributary privacy policy
 
-*Last updated: November 21, 2026*
+*Last updated: December 3, 2026*
 
 Tributary is a Windows wallpaper app made by LEIIID. This page explains what it keeps, what it sends over the internet, and why.
 
@@ -25,6 +25,8 @@ Tributary keeps its information in its own folder on your PC. Nothing from that 
 - A log of what the app did, so problems can be found. It stays on your PC unless you choose to share it.
 
 You can delete any or all of this from the app's settings. Uninstalling Tributary deletes it all.
+
+If you keep pictures on another drive, that folder stays when you uninstall; delete it yourself, or use Delete app data first.
 
 **Pictures in your own folders** are read where they are. They're never uploaded or changed.
 
